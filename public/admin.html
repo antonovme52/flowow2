@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Админ панель — Flowow</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/admin.css" />
+</head>
+<body>
+    <div id="login-container" class="login-container">
+        <div class="login-box">
+            <h1>Админ панель Flowow</h1>
+            <form id="login-form">
+                <label>
+                    Имя пользователя
+                    <input type="text" id="username" required placeholder="admin" />
+                </label>
+                <label>
+                    Пароль
+                    <input type="password" id="password" required placeholder="••••••••" />
+                </label>
+                <button type="submit" class="btn btn-primary">Войти</button>
+                <div id="login-error" class="error-message"></div>
+            </form>
+        </div>
+    </div>
+
+    <div id="admin-container" class="admin-container" style="display: none;">
+        <header class="admin-header">
+            <div class="container">
+                <h1>Админ панель</h1>
+                <button id="logout-btn" class="btn btn-outline">Выйти</button>
+            </div>
+        </header>
+
+        <main class="admin-main">
+            <div class="container">
+                <div class="admin-section">
+                    <h2>Добавить новый товар</h2>
+                    <form id="product-form" class="product-form">
+                        <label>
+                            Название товара
+                            <input type="text" id="product-name" required placeholder="Розовый шелк" />
+                        </label>
+                        <label>
+                            Описание
+                            <textarea id="product-description" required rows="3" placeholder="Нежные пионы и розы из японского шелка."></textarea>
+                        </label>
+                        <label>
+                            Цена (₽)
+                            <input type="number" id="product-price" required min="0" step="0.01" placeholder="6490" />
+                        </label>
+                        <label>
+                            Изображение
+                            <input type="file" id="product-image" accept="image/*" />
+                            <small id="image-hint">Максимальный размер: 5MB. Форматы: JPG, PNG, GIF, WebP, AVIF</small>
+                            <small id="image-edit-hint" style="display: none; color: #f2b880;">Выберите новое изображение, чтобы заменить текущее</small>
+                            <div id="image-preview" class="image-preview"></div>
+                        </label>
+                        <div class="form-actions">
+                            <button type="submit" class="btn btn-primary" id="submit-btn">Добавить товар</button>
+                            <button type="button" class="btn btn-outline" id="cancel-edit-btn" style="display: none;">Отмена</button>
+                        </div>
+                        <input type="hidden" id="edit-product-id" />
+                    </form>
+                </div>
+
+                <div class="admin-section">
+                    <h2>Список товаров</h2>
+                    <div id="products-list" class="products-list">
+                        <div class="loading">Загрузка товаров...</div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="js/admin.js"></script>
+</body>
+</html>
+

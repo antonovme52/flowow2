@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Flowow — Искусственные букеты с любовью</title>
+    <meta name="description" content="Искусственные букеты премиум-качества. Долговечные, гипоаллергенные, с быстрой доставкой." />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/styles.css" />
+    <link rel="icon" href="assets/img/favicon.png" />
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="#hero" class="logo">Flowow</a>
+            <nav class="nav">
+                <a href="#catalog">Каталог</a>
+                <a href="#why">Почему мы</a>
+                <a href="#reviews">Отзывы</a>
+                <a href="#delivery">Доставка</a>
+                <a href="#contact" class="btn btn-small">Заказать</a>
+            </nav>
+            <button class="hamburger" aria-label="Открыть меню" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- HERO with multi-layer parallax -->
+        <section id="hero" class="hero" aria-label="Премиальные искусственные букеты">
+            <div class="hero-bg layer" data-depth="0.15"></div>
+            <div class="hero-petals layer" data-depth="0.3"></div>
+            <div class="container hero-inner">
+                <h1>Искусственные букеты, созданные радовать долго</h1>
+                <p>Премиальные материалы, живая текстура и идеальная форма. Сохраняют красоту без ухода.</p>
+                <div class="hero-cta">
+                    <a href="#catalog" class="btn btn-primary">Смотреть каталог</a>
+                    <a href="#contact" class="btn btn-outline">Индивидуальный заказ</a>
+                </div>
+                <div class="hero-badges">
+                    <span>Гарантия 12 месяцев</span>
+                    <span>Доставка по РФ</span>
+                    <span>Гипоаллергенно</span>
+                </div>
+            </div>
+            <button class="scroll-down" aria-label="Листать вниз" data-scroll="#catalog"></button>
+        </section>
+
+        <!-- Catalog -->
+        <section id="catalog" class="section section-light">
+            <div class="container">
+                <div class="section-head">
+                    <h2>Каталог букетов</h2>
+                    <p>Выберите готовую композицию или закажите персональный дизайн.</p>
+                </div>
+                <div class="grid products">
+                    <!-- Product cards -->
+                    <article class="card">
+                        <div class="card-media" style="--bg:url('imges/photo_2025-10-22_20-43-48.jpg');"></div>
+                        <div class="card-body">
+                            <h3>Розовый шелк</h3>
+                            <p>Нежные пионы и розы из японского шелка.</p>
+                            <div class="card-foot">
+                                <span class="price">6 490 ₽</span>
+                                <a href="#contact" class="btn btn-small">Заказать</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="card">
+                        <div class="card-media" style="--bg:url('imges/photo_2025-11-04_18-02-31.jpg');"></div>
+                        <div class="card-body">
+                            <h3>Северное сияние</h3>
+                            <p>Элегантная композиция в холодной палитре.</p>
+                            <div class="card-foot">
+                                <span class="price">7 290 ₽</span>
+                                <a href="#contact" class="btn btn-small">Заказать</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="card">
+                        <div class="card-media" style="--bg:url('imges/photo_2025-08-31_22-30-43.jpg');"></div>
+                        <div class="card-body">
+                            <h3>Теплый закат</h3>
+                            <p>Солнечные оттенки для особых моментов.</p>
+                            <div class="card-foot">
+                                <span class="price">5 990 ₽</span>
+                                <a href="#contact" class="btn btn-small">Заказать</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="card">
+                        <div class="card-media" style="--bg:url('imges/photo_2025-06-30_21-48-03.jpg');"></div>
+                        <div class="card-body">
+                            <h3>Белое облако</h3>
+                            <p>Эфирная композиция в минималистичном стиле.</p>
+                            <div class="card-foot">
+                                <span class="price">6 990 ₽</span>
+                                <a href="#contact" class="btn btn-small">Заказать</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why us with parallax background -->
+        <section id="why" class="section parallax parallax-texture" aria-label="Наши преимущества">
+            <div class="container">
+                <div class="section-head">
+                    <h2>Почему выбирают Flowow</h2>
+                </div>
+                <div class="grid features">
+                    <div class="feature">
+                        <h3>Как живые</h3>
+                        <p>Текстуры и оттенки не отличить от свежих цветов.</p>
+                    </div>
+                    <div class="feature">
+                        <h3>Долговечность</h3>
+                        <p>Сохраняют форму и цвет годами, не требуют ухода.</p>
+                    </div>
+                    <div class="feature">
+                        <h3>Индивидуальность</h3>
+                        <p>Создадим букет по фото, стилю и бюджету.</p>
+                    </div>
+                    <div class="feature">
+                        <h3>Гипоаллергенно</h3>
+                        <p>Без запаха и пыльцы — комфортно для всех.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Reviews -->
+        <section id="reviews" class="section section-light">
+            <div class="container">
+                <div class="section-head">
+                    <h2>Отзывы</h2>
+                </div>
+                <div class="reviews">
+                    <blockquote>
+                        <p>Невероятно! Гости решили, что букет живой. Стоит у нас уже 8 месяцев.</p>
+                        <footer>— Анна</footer>
+                    </blockquote>
+                    <blockquote>
+                        <p>Быстрая доставка и очень красивое оформление. Закажу ещё.</p>
+                        <footer>— Мария</footer>
+                    </blockquote>
+                    <blockquote>
+                        <p>Оттенки и текстуры просто искусство. Рекомендую!</p>
+                        <footer>— Ксения</footer>
+                    </blockquote>
+                </div>
+            </div>
+        </section>
+
+        <!-- Delivery -->
+        <section id="delivery" class="section parallax parallax-soft" aria-label="Доставка и оплата">
+            <div class="container">
+                <div class="section-head">
+                    <h2>Доставка и оплата</h2>
+                    <p>Курьером по городу и транспортными компаниями по России.</p>
+                </div>
+                <ul class="list">
+                    <li>Доставка по городу: 1–2 дня</li>
+                    <li>По России: 2–7 дней</li>
+                    <li>Оплата: картой, СБП, безнал</li>
+                    <li>Упаковка-подарок по запросу</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact" class="section section-light">
+            <div class="container contact">
+                <div class="contact-text">
+                    <h2>Сделаем букет мечты</h2>
+                    <p>Опишите стиль, цвета и бюджет — предложим варианты в течение часа.</p>
+                    <div class="contact-cta">
+                        <a class="btn btn-primary" href="https://wa.me/79990000000" target="_blank" rel="noreferrer noopener">Написать в WhatsApp</a>
+                        <a class="btn btn-outline" href="tel:+79990000000">Позвонить</a>
+                    </div>
+                </div>
+                <form class="contact-form" action="mailto:hello@example.com" method="post" enctype="text/plain">
+                    <label>
+                        Имя
+                        <input type="text" name="name" required placeholder="Ваше имя" />
+                    </label>
+                    <label>
+                        Телефон
+                        <input type="tel" name="phone" required placeholder="+7 (___) ___-__-__" />
+                    </label>
+                    <label>
+                        Комментарий
+                        <textarea name="message" rows="4" placeholder="Хочу букет в теплых тонах…"></textarea>
+                    </label>
+                    <button class="btn btn-primary" type="submit">Отправить запрос</button>
+                    <p class="form-note">Нажимая «Отправить», вы соглашаетесь с обработкой персональных данных.</p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <a href="#hero" class="logo">Flowow</a>
+            <nav class="footer-nav">
+                <a href="#catalog">Каталог</a>
+                <a href="#why">Почему мы</a>
+                <a href="#reviews">Отзывы</a>
+                <a href="#delivery">Доставка</a>
+                <a href="#contact">Контакты</a>
+            </nav>
+            <div class="legal">© 2025 Flowow. Все права защищены.</div>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js" defer></script>
+</body>
+</html>
+
+

@@ -1,0 +1,14 @@
+node_modules
+npm-debug.log
+.env
+.env.local
+.git
+.gitignore
+README.md
+QUICK_START.md
+SETUP.md
+.DS_Store
+*.log
+.vscode
+.idea
+
